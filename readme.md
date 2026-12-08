@@ -7,6 +7,13 @@
 ![Laravel 13](https://img.shields.io/badge/Laravel-13-ff2d20)
 ![Filament 5](https://img.shields.io/badge/Filament-5-f59e0b)
 
+## Canlı demo
+
+[![Render'a yükle](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/rose-omer/MusteriYonetimPaneli)
+
+Demo yalnız sahte veriyle çalışır. Giriş: `izleyici@demo.test` / `password`. Veri her açılışta sıfırdan
+kurulur. Ücretsiz planda servis boşta uyur; ilk açılış yaklaşık 1 dakika sürer.
+
 ## Ekran görüntüleri
 
 Görüntüler yerel demo hesabı ve seed verisiyle alındı. Firma adları ve tutarlar örnektir.
