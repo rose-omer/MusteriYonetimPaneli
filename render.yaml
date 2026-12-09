@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: musteri-yonetim-paneli
+    runtime: docker
+    plan: free
+    dockerContext: ./MusteriYonetim
+    dockerfilePath: ./MusteriYonetim/Dockerfile
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: Müşteri Yönetim Paneli
+      - key: APP_ENV
+        value: demo
+      - key: APP_DEBUG
+        value: "false"
+      # APP_KEY verilmez: Render'ın generateValue çıktısı "base64:" + 32 bayt biçiminde değil.
+      # Anahtarı docker/start.sh açılışta üretir.
+      - key: APP_LOCALE
+        value: tr
+      - key: APP_FAKER_LOCALE
+        value: tr_TR
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: DB_CONNECTION
+        value: sqlite
+      - key: MAIL_MAILER
+        value: log

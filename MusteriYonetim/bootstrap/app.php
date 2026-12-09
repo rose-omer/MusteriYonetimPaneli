@@ -11,6 +11,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Render gibi TLS'i önde sonlandıran vekil: X-Forwarded-* başlıklarına güven (https URL).
+        $middleware->trustProxies(at: '*');
+
         // Oturumsuz istek panelin giriş sayfasına gider.
         $middleware->redirectGuestsTo(fn () => route('filament.admin.auth.login'));
     })
